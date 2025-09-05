@@ -1,107 +1,60 @@
-# React
+# 🚀 Proyecto React
 
-A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
+Un proyecto moderno basado en **React** que utiliza las últimas tecnologías de frontend y herramientas para construir aplicaciones web responsivas y rápidas.  
 
-## 🚀 Features
+## 🏷️ Tecnologías principales  
 
-- **React 18** - React version with improved rendering and concurrent features
-- **Vite** - Lightning-fast build tool and development server
-- **Redux Toolkit** - State management with simplified Redux setup
-- **TailwindCSS** - Utility-first CSS framework with extensive customization
-- **React Router v6** - Declarative routing for React applications
-- **Data Visualization** - Integrated D3.js and Recharts for powerful data visualization
-- **Form Management** - React Hook Form for efficient form handling
-- **Animation** - Framer Motion for smooth UI animations
-- **Testing** - Jest and React Testing Library setup
+![React](https://img.shields.io/badge/React-18-61dafb?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-%5E4-646cff?style=for-the-badge&logo=vite&logoColor=yellow)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-%5E1-764abc?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%5E3-38bdf8?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![React Router](https://img.shields.io/badge/React%20Router-v6-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-%5E7-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-%5E29-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-## 📋 Prerequisites
+---
 
-- Node.js (v14.x or higher)
-- npm or yarn
+## 🚀 Características
 
-## 🛠️ Installation
+- **React 18** – Última versión de React con mejoras en el renderizado y funciones concurrentes.  
+- **Vite** – Herramienta de construcción y servidor de desarrollo ultrarrápido.  
+- **Redux Toolkit** – Manejo de estado con configuración simplificada de Redux.  
+- **TailwindCSS** – Framework CSS con utilidades listas y amplia personalización.  
+- **React Router v6** – Enrutamiento declarativo para aplicaciones React.  
+- **Visualización de datos** – Integración con D3.js y Recharts para gráficos y visualizaciones.  
+- **Manejo de formularios** – React Hook Form para formularios eficientes.  
+- **Animaciones** – Framer Motion para transiciones y animaciones suaves.  
+- **Pruebas** – Configuración con Jest y React Testing Library.  
 
-1. Install dependencies:
+---
+
+## 📋 Requisitos previos
+
+- **Node.js** (v14 o superior)  
+- **npm** o **yarn**  
+
+---
+
+## 🛠️ Instalación
+
+1. Clonar el repositorio:  
+
    ```bash
-   npm install
-   # or
-   yarn install
-   ```
-   
-2. Start the development server:
-   ```bash
-   npm start
-   # or
-   yarn start
-   ```
+   git clone https://github.com/tu-usuario/tu-repo.git
+   cd tu-repo
 
-## 📁 Project Structure
 
-```
 react_app/
-├── public/             # Static assets
+├── public/             # Archivos estáticos
 ├── src/
-│   ├── components/     # Reusable UI components
-│   ├── pages/          # Page components
-│   ├── styles/         # Global styles and Tailwind configuration
-│   ├── App.jsx         # Main application component
-│   ├── Routes.jsx      # Application routes
-│   └── index.jsx       # Application entry point
-├── .env                # Environment variables
-├── index.html          # HTML template
-├── package.json        # Project dependencies and scripts
-├── tailwind.config.js  # Tailwind CSS configuration
-└── vite.config.js      # Vite configuration
-```
-
-## 🧩 Adding Routes
-
-To add new routes to the application, update the `Routes.jsx` file:
-
-```jsx
-import { useRoutes } from "react-router-dom";
-import HomePage from "pages/HomePage";
-import AboutPage from "pages/AboutPage";
-
-const ProjectRoutes = () => {
-  let element = useRoutes([
-    { path: "/", element: <HomePage /> },
-    { path: "/about", element: <AboutPage /> },
-    // Add more routes as needed
-  ]);
-
-  return element;
-};
-```
-
-## 🎨 Styling
-
-This project uses Tailwind CSS for styling. The configuration includes:
-
-- Forms plugin for form styling
-- Typography plugin for text styling
-- Aspect ratio plugin for responsive elements
-- Container queries for component-specific responsive design
-- Fluid typography for responsive text
-- Animation utilities
-
-## 📱 Responsive Design
-
-The app is built with responsive design using Tailwind CSS breakpoints.
-
-
-## 📦 Deployment
-
-Build the application for production:
-
-```bash
-npm run build
-```
-
-## 🙏 Acknowledgments
-
-- Built with [Rocket.new](https://rocket.new)
-- Powered by React and Vite
-- Styled with Tailwind CSS
-
-Built with ❤️ on Rocket.new
+│   ├── components/     # Componentes reutilizables de UI
+│   ├── pages/          # Páginas de la aplicación
+│   ├── styles/         # Estilos globales y configuración de Tailwind
+│   ├── App.jsx         # Componente principal de la aplicación
+│   ├── Routes.jsx      # Definición de rutas
+│   └── index.jsx       # Punto de entrada
+├── .env                # Variables de entorno
+├── index.html          # Plantilla HTML
+├── package.json        # Dependencias y scripts
+├── tailwind.config.js  # Configuración de TailwindCSS
+└── vite.config.js      # Configuración de Vite
